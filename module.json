@@ -1,0 +1,21 @@
+{
+  "name": "genesys--volga-game-ru",
+  "title": "Volga pack",
+  "description": "Genesys rusification for suctom game",
+  "authors": [{"name": "Kappa"}],
+  "version": "0.0.1",
+  "compatibility": {
+		"minimum": "13",
+		"verified": "13"
+	},
+  "languages": [
+    {
+      "lang": "ru",
+      "name": "Russian",
+      "path": "lang/ru.json"
+    }
+  ],
+  "url": "https://github.com/ndebogory/genesys-volga-hame-module",
+    "manifest": "https://raw.githubusercontent.com/ndebogory/genesys-volga-hame-module/master/module.json",
+    "download": "https://github.com/ndebogory/genesys-volga-hame-module/archive/refs/tags/0.0.1.zip"
+}
