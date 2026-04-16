@@ -193,6 +193,7 @@
   "SWFFG.SkillsNameMelee": "Ближний бой",
   "SWFFG.SkillsNameMeleeAbbreviation": "M",
   "SWFFG.SkillsNameNegotiation": "Переговоры",
+  "SWFFG.SkillsNameOperating": "Управление машинами",
   "SWFFG.SkillsNamePerception": "Внимание",
   "SWFFG.SkillsNameResilience": "Стойкость",
   "SWFFG.SkillsNameSkulduggery": "Жульничество",
@@ -202,7 +203,7 @@
   "SWFFG.SkillsNameVigilance": "Бдительность",
 
   "VOLGA.SkillsNameCartography": "Картография",
-  "VOLGA.SkillsNameHerbalism": "Гербализм",
+  "VOLGA.SkillsNameHerbalism": "Травничество",
   "VOLGA.SkillsNameReligion": "Религия",
 
   "SWFFG.WeaponRangeEngaged": "Engaged",
